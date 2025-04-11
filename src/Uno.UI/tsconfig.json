@@ -15,6 +15,7 @@
 	"include": [
 		"ts/**/*",
 		"tsBindings/**/*",
-		"../Uno.UWP/js/*",
+		"../Uno.UI.Runtime.Skia.WebAssembly.Browser/ts/Runtime/BrowserNativeElementHostingExtension.ts",
+		"../Uno.UWP/js/*"
 	]
 }

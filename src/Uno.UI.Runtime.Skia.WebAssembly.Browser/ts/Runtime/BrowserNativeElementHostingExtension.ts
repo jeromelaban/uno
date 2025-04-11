@@ -1,5 +1,5 @@
-namespace Uno.UI.Runtime.Skia {
-	export class BrowserNativeElementHostingExtension {
+namespace Uno.UI.NativeElementHosting {
+	export class BrowserHtmlElement {
 		private static clipPath: SVGPathElement;
 
 		public static setSvgClipPathForNativeElementHost(path: string) {

@@ -119,10 +119,7 @@
 		<MakeDir Directories="$(OutputPath)/javascript" />
 	</Target>
 
-	<Target Name="_UnoSetupTSCompilationUpdateEmbeddedResources"
-			Condition="'$(BuildingProject)' != 'false' and '$(DesignTimeBuild)' != 'true'"
-			DependsOnTargets="CompileTypeScriptWithTSConfig"
-			BeforeTargets="_UnoEmbeddedResourcesInjection">
+	<Target Name="_UnoSetupTSCompilationUpdateEmbeddedResources" Condition="'$(BuildingProject)' != 'false' and '$(DesignTimeBuild)' != 'true'" DependsOnTargets="CompileTypeScriptWithTSConfig" BeforeTargets="_UnoEmbeddedResourcesInjection">
 			<PropertyGroup>
 				<_unoUIDTsFilePath>$(OutputPath)/javascript/Uno.UI.d.ts</_unoUIDTsFilePath>
 			</PropertyGroup>
